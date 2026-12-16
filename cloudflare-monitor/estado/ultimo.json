@@ -1,25 +1,25 @@
 {
-  "consultado_utc": "2026-12-15T11:24:18Z",
+  "consultado_utc": "2026-12-16T06:57:52Z",
   "mes_desde_utc": "2026-12-01T00:00:00Z",
   "almacenamiento": {
-    "megabytes": 202.87,
-    "objetos": 388
+    "megabytes": 214.77,
+    "objetos": 411
   },
   "operaciones_mes_bucket": {
-    "A": 29,
-    "B": 420,
+    "A": 51,
+    "B": 973,
     "sin_clasificar": 0
   },
   "transferencia_mes_bucket": {
-    "bytesUpload": 16262196,
-    "bytesDownload": 210876207
+    "bytesUpload": 28154752,
+    "bytesDownload": 496962658
   },
   "worker": {
-    "requests": 62,
+    "requests": 121,
     "errors": 0
   },
   "worker_dia_cuenta": {
-    "desde_utc": "2026-12-15T00:00:00Z",
+    "desde_utc": "2026-12-16T00:00:00Z",
     "requests": 0,
     "errors": 0
   },
