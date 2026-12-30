@@ -1,5 +1,5 @@
 {
-  "consultado_utc": "2026-12-29T21:11:20Z",
+  "consultado_utc": "2026-12-30T20:45:50Z",
   "mes_desde_utc": "2026-12-01T00:00:00Z",
   "almacenamiento": {
     "megabytes": 381.9,
@@ -19,8 +19,8 @@
     "errors": 0
   },
   "worker_dia_cuenta": {
-    "desde_utc": "2026-12-29T00:00:00Z",
-    "requests": 1548,
+    "desde_utc": "2026-12-30T00:00:00Z",
+    "requests": 0,
     "errors": 0
   },
   "alertas_orientativas": []
